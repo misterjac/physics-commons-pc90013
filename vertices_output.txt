@@ -1,0 +1,6 @@
+Five-node supports enumerated: 8568; feasible bases: 54
+h=0: primal margin 10.061210265; supporting nodes 0,9,10,11,17.
+h=1: primal margin 2.165032394; supporting nodes 0,9,10,11,17.
+h=2: primal margin 0.092875891; supporting nodes 0,9,10,11,17.
+h=3: primal margin 0.012027363; supporting nodes 0,9,10,11,17.
+All exact primal checks passed.

@@ -1,0 +1,80 @@
+{
+  "scope": "Redacted contribution-specific file creation events from the Codex session and complete numerical command/output replays. All commands use repository-relative paths.",
+  "development": [
+    {
+      "start_utc": "2026-12-09T14:09:41.360Z",
+      "tool": "local shell",
+      "created_files": [
+        "README.md",
+        "log.md"
+      ],
+      "contents": "See the respective files in the materials."
+    },
+    {
+      "start_utc": "2026-12-09T14:21:27.235Z",
+      "tool": "local shell",
+      "created_files": [
+        "verify.py",
+        "generate.py"
+      ],
+      "contents": "See the respective files in the materials."
+    },
+    {
+      "start_utc": "2026-12-09T14:23:36.276Z",
+      "tool": "local shell",
+      "created_files": [
+        "verify.py"
+      ],
+      "contents": "See the respective files in the materials."
+    },
+    {
+      "start_utc": "2026-12-09T14:23:59.056Z",
+      "tool": "local shell",
+      "created_files": [
+        "vertices.py"
+      ],
+      "contents": "See the respective files in the materials."
+    },
+    {
+      "start_utc": "2026-12-09T14:25:25.158Z",
+      "tool": "local shell",
+      "created_files": [
+        "proof.md"
+      ],
+      "contents": "See the respective files in the materials."
+    },
+    {
+      "start_utc": "2026-12-09T14:26:37.139Z",
+      "tool": "local shell",
+      "created_files": [
+        "README.md",
+        "audit.md"
+      ],
+      "contents": "See the respective files in the materials."
+    },
+    {
+      "start_utc": "2026-12-09T14:27:13.983Z",
+      "tool": "local shell",
+      "created_files": [
+        "trace"
+      ],
+      "contents": "See the respective files in the materials."
+    }
+  ],
+  "replay": [
+    {
+      "tool": "local shell",
+      "start_utc": "2026-12-09T14:27:14.066976+00:00",
+      "command": "python3 -I -B verify.py",
+      "exit_code": 0,
+      "stdout": "Exact exclusion radius 1498/125 = 11.984 and prefix threshold 47/1000\nh=0: all 18 nodes covered; strict contradiction margin > 10061210/1000000\nh=1: all 18 nodes covered; strict contradiction margin > 2165032/1000000\nh=2: all 18 nodes covered; strict contradiction margin > 92875/1000000\nh=3: all 18 nodes covered; strict contradiction margin > 12027/1000000\nNo 17-stage order-four tableau is feasible at the stated radius.\n"
+    },
+    {
+      "tool": "local shell",
+      "start_utc": "2026-12-09T14:27:14.119251+00:00",
+      "command": "python3 -B vertices.py",
+      "exit_code": 0,
+      "stdout": "Five-node supports enumerated: 8568; feasible bases: 54\nh=0: primal margin 10.061210265; supporting nodes 0,9,10,11,17.\nh=1: primal margin 2.165032394; supporting nodes 0,9,10,11,17.\nh=2: primal margin 0.092875891; supporting nodes 0,9,10,11,17.\nh=3: primal margin 0.012027363; supporting nodes 0,9,10,11,17.\nAll exact primal checks passed.\n"
+    }
+  ]
+}
