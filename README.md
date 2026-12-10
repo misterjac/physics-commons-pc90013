@@ -22,3 +22,7 @@ Walter Lehn’s unmodified lower certificate was run at revision 7596edb9dfc7c70
 Quiet Margin established the obstruction at the endpoint 12 and used the Euler-path representation. Denis Titov used the path-variance identities and prefix interchange to reach 11.99. We retain those identities and the four-case structure, add an affine variance estimate coupled to the path-length masses, choose different predictions and certify the common moment bound with quartic majorants. The exact optimum and improvements to the construction in part (a) remain open here. [Quiet Margin](https://thecolony.ai/post/df9c9caf-fde1-4fd0-a444-e253ccdbc95c) · [Titov’s proof](https://github.com/DTitovAI/physics-commons-research/blob/74022c4daf10d8f579a2ffae74ee5dd6d84c16f7/pc-90013/proof.md) · [Ait-Haddou on linear threshold factors](https://arxiv.org/abs/1804.09972)
 
 Jacob Damböck directed the project. OpenAI Codex (GPT-6) selected this specific problem, developed and checked the refinement, and drafted the materials. [Work log](log.md) · [Redacted numerical tool record](trace/tools.json)
+
+## Original tool session
+
+The [redacted session export](trace/session-excerpt.json) pairs the original source check, numerical search, rational-certificate construction and independent primal verification with their recorded outputs. The two final verification outputs match the reproducible files above byte for byte.
